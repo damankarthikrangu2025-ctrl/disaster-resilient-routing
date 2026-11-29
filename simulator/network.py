@@ -110,3 +110,15 @@ def draw_network(G, path=None, scores=None, ax=None):
     ax.set_title(f"Alive: {len(alive)}  Dead: {len(dead)}")
     if own_figure:
         plt.show()  # only show when we made the figure
+
+def apply_failures(G, fraction, rng):
+    alive = get_alive_nodes(G)
+    k = int(fraction * len(alive))  # how many nodes to kill
+    killed = []
+    if k > 0:
+        picked = rng.choice(alive, size=k, replace=False)  # random alive nodes, no repeats
+        killed = [int(n) for n in picked]
+        for n in killed:
+            G.nodes[n]["alive"] = False
+    update_links(G)  # dead nodes lose all their edges
+    return killed
