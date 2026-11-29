@@ -23,3 +23,5 @@ SCORE_REFRESH_EVERY = 3          # ai routing rescoring interval in steps
 DATA_PATH = "ml/data.csv"
 MODEL_PATH = "ml/model.joblib"
 RESULTS_DIR = "experiments/results"
+
+#hi 
