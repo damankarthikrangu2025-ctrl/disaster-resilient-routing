@@ -25,8 +25,7 @@ def train_model(data_path=DATA_PATH, model_path=MODEL_PATH):
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.2, random_state=42, stratify=y)
 
-    clf = RandomForestClassifier(n_estimators=100, random_state=42,
-                                  n_jobs=-1, class_weight=weight)
+    clf = RandomForestClassifier(n_estimators=100, max_depth=12, random_state=42, n_jobs=-1, class_weight=weight)
     clf.fit(X_train, y_train)
     y_pred = clf.predict(X_test)
     y_proba = clf.predict_proba(X_test)[:, 1]  # probability of label 1
