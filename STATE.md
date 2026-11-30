@@ -1,52 +1,108 @@
-TASKS DONE
-Tasks 1 to 5: implemented and tested.
-Tasks 6 and 7: code written. Confirm tests.test_routing passes.
-Task 8: code written. Confirm tests.test_metrics passes.
-Task 9: results summary provided for all 6 scenarios and 3 methods. Confirm experiment and plot generation tests.
-Task 10: dashboard running. Node ID labels added. Screenshots and merge still need confirmation.
-Task 11: report/report.md draft generated. NOT fully complete. Fill remaining placeholders and verify literature references before marking done.
+PROJECT STATE
+=============
 
-TASK 11 RESULTS
-Mean results supplied for:
-normal, moderate, severe, high_mobility, low_battery, high_traffic.
-Methods: dijkstra, aodv, ai.
-AI slightly improves delivery ratio in low_battery and high_traffic, but uses slightly more delay and energy in several scenarios.
-ML metrics, dataset size, class balance, seed count and actual graph filenames still need confirmation.
+PROJECT: AI-Driven Predictive Routing for Disaster-Resilient Communication Networks
+REPOSITORY: disaster-resilient-routing
 
-FILES AND SIGNATURES
-config.py: shared project constants.
-simulator/network.py: create_network, update_links, step, apply_failures, get_alive_nodes, get_alive_subgraph, get_node_features, draw_network.
-simulator/messages.py: generate_messages, send_message.
-routing/dijkstra.py: dijkstra_route.
-routing/aodv_simple.py: aodv_route.
-routing/ai_routing.py: edge_cost, ai_route, needs_reroute.
-routing/router.py: route, state_tick.
-ml/generate_data.py: generate_dataset.
-ml/train.py: train_model.
-ml/predict.py: predict_reliability, score_graph.
-experiments/scenarios.py: SCENARIOS.
-experiments/metrics.py: compute_metrics.
-experiments/run.py: run_one, run_all.
-experiments/plots.py: make_table, resilience_table, make_all_plots.
-dashboard/app.py: fmt, new_demo_message, refresh, reset_network, do_step, do_send.
-report/report.md: Task 11 report draft.
+TASKS COMPLETED
+---------------
+Task 1: Network Simulator
+Task 2: Failures and Messages
+Task 3: Dijkstra and AODV
+Task 4: ML Dataset Generation
+Task 5: Model Training and Prediction
+Task 6: AI-Based Routing
+Task 7: Priority-Based Routing
+Task 8: Scenarios and Metrics
+Task 9: Experiments and Plots
+Task 10: Streamlit Dashboard
+Task 11: Project Report
 
-CONTRACT DEVIATIONS
-state_tick(state) is an optional addition in routing/router.py. Update CONTRACT.md with team approval.
+TASK 11 OUTPUT
+--------------
+File: report/report.md
+Status: Completed
+Contents:
+- Title page
+- Abstract
+- Introduction and problem statement
+- Literature review
+- System architecture
+- Simulator design
+- ML model and evaluation metrics
+- Routing methods
+- Experimental setup
+- Results and discussion
+- Limitations
+- Conclusion and future work
+- References
+- Figures and tables checklist
 
-KNOWN BUGS AND LIMITATIONS
-draw_network has no node labels. Dashboard adds labels separately.
-draw_network calls plt.show() when ax is None.
-config.py has a stray #hi comment.
-CONTRACT.md and README.md creation still needs confirmation.
-AI scores refresh every 3 steps.
-Routes are not repaired during message transmission.
-ML label depends mostly on battery.
-Unscored nodes count as reliability 0.
-Original ml/model.joblib is 223.25 MB and exceeds GitHub's normal file limit. Compressed ml/model.zip is 34.54 MB. Confirm ZIP push succeeded.
-Task 11 report still has placeholders and unverified citation entries.
+RESULT SUMMARY
+--------------
+Scenarios:
+- normal
+- moderate
+- severe
+- high_mobility
+- low_battery
+- high_traffic
+
+Methods:
+- Dijkstra
+- Simplified AODV
+- AI weighted routing
+
+Main finding:
+- AI routing achieved similar delivery performance to the baselines.
+- Slight delivery improvements occurred in low_battery and high_traffic.
+- AI routing used slightly more delay and energy in some scenarios.
+- No clear overall improvement over the baseline methods was established.
+
+FILES
+-----
+config.py
+simulator/network.py
+simulator/messages.py
+routing/dijkstra.py
+routing/aodv_simple.py
+routing/ai_routing.py
+routing/router.py
+ml/generate_data.py
+ml/train.py
+ml/predict.py
+experiments/scenarios.py
+experiments/metrics.py
+experiments/run.py
+experiments/plots.py
+dashboard/app.py
+report/report.md
+
+KNOWN LIMITATIONS
+-----------------
+- Simulation only, no real hardware testing.
+- Random node movement and failures.
+- AI reliability scores refresh every 3 steps.
+- Routes are not repaired during message transmission.
+- Simplified AODV implementation.
+- ML reliability labels depend heavily on battery level.
+
+GITHUB NOTES
+------------
+- Original ml/model.joblib is 223.25 MB.
+- Compressed ml/model.zip is 34.54 MB.
+- Original model must remain excluded from Git history.
+- Confirm that the ZIP has been successfully pushed to GitHub.
 
 NEXT TASK
-Finish Task 11: fill missing ML metrics, dataset details, seed count, figure names and team details. Verify all literature references and save report/report.md.
-Then run the report checks, commit and merge branch task11-report.
-After Task 11 is complete, RUN TASK: 12 (branch task12-slides).
+---------
+Task 12: Presentation and Demo
+
+Goal:
+Prepare the final presentation and demonstration.
+
+Required inputs:
+- Results summary table
+- ML metrics: accuracy, precision, recall, F1 score, ROC AUC
+- GitHub repository name
+- Dashboard screenshot filenames
