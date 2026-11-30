@@ -92,4 +92,12 @@ Python 3.10+, NetworkX, NumPy, pandas, scikit-learn, joblib, matplotlib, Streaml
 
 ## License
 
-`[INSERT RESULT]`
+## License
+
+Copyright (c) 2026 Mohammed Ayman,
+Daman Karthik, Sriram Chava and
+Sidharth Thavara Sayooj.
+
+All Rights Reserved.
+
+See the [LICENSE](LICENSE) file for details.
