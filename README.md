@@ -7,7 +7,7 @@ path. We compare this AI weighted routing against Dijkstra and a simplified AODV
 six scenarios, to honestly test if predicting node reliability improves delivery, delay, and
 energy use.
 
-Repository: `[INSERT RESULT: repo name/link]`
+Repository: `disaster-resilient-routing`
 
 ## Folder Structure
 
@@ -85,10 +85,10 @@ Python 3.10+, NetworkX, NumPy, pandas, scikit-learn, joblib, matplotlib, Streaml
 
 | Name | Role |
 |---|---|
-| `[INSERT RESULT]` | `[INSERT RESULT]` |
-| `[INSERT RESULT]` | `[INSERT RESULT]` |
-| `[INSERT RESULT]` | `[INSERT RESULT]` |
-| `[INSERT RESULT]` | `[INSERT RESULT]` |
+| `Mohammed Ayman` | `25BDE0098` |
+| `Daman Karthik` | `25BDE0096` |
+| `Sriram Chava` | `25BYB0026` |
+| `Sidharth Thavara Sayooj` | `25BDE0097` |
 
 ## License
 
