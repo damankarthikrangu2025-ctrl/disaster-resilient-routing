@@ -1,5 +1,7 @@
 # ml/predict.py
 import os
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning, module="sklearn.utils.parallel")
 import random
 import pandas as pd
 import joblib
@@ -30,6 +32,7 @@ def predict_reliability(node_features):
     if model == "MISSING":
         return _fallback_rng.random()  # stub fallback, contract allows this
     df = pd.DataFrame([node_features], columns=FEATURES)  # same column order as training
+    model.n_jobs = 1  # no thread pool for a single row
     return float(model.predict_proba(df)[0][1])  # probability of label 1
 
 
